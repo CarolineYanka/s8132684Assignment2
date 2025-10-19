@@ -25,21 +25,20 @@ class DashboardFragment : Fragment(R.layout.fragment_dashboard) {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        // Initialize Adapter with click listener
+
         adapter = EntityAdapter { entity ->
-            // This is one way to pass data. Safe Args is another.
             findNavController().navigate(
                 R.id.action_dashboardFragment_to_detailsFragment,
                 Bundle().apply { putParcelable("entity", entity) }
             )
         }
 
-        // Setup RecyclerView
+        //RecyclerView
         val recyclerView: RecyclerView = view.findViewById(R.id.recyclerView)
         recyclerView.adapter = adapter
         recyclerView.layoutManager = LinearLayoutManager(requireContext())
 
-        // Use lifecycleScope to collect StateFlows
+
         viewLifecycleOwner.lifecycleScope.launch {
             viewModel.entities.collect { entities ->
                 adapter.submitList(entities)

@@ -18,22 +18,23 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:textStyle="bold"
-            android:textSize="18sp"
-            android:textColor="@android:color/black" />
+            android:textSize="17dp"
+            android:textColor="#A00439" />
 
         <TextView
             android:id="@+id/textMuscleGroup"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textSize="14sp"
-            android:textColor="@android:color/darker_gray" />
+            android:textSize="15dp"
+            android:textColor="#7E0854" />
 
         <TextView
             android:id="@+id/textDifficulty"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:textSize="14sp"
-            android:textColor="@android:color/holo_blue_dark" />
+            android:textColor="#310312"
+            android:textStyle="bold"
+            android:textSize="14dp" />
 
     </LinearLayout>
 </androidx.cardview.widget.CardView>

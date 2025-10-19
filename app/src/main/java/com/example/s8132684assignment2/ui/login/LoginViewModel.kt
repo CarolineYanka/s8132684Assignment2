@@ -24,7 +24,7 @@ class LoginViewModel @Inject constructor(
 
                 val response = loginRepository.login(username, password)
 
-                // Handle response: store keypass
+
                 if (response.keypass != null) {
                     _loginState.value = LoginUiState.Success(response.keypass)
                 } else {
